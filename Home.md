@@ -2,7 +2,7 @@
 
 ## 简介
 
-装载自[乙醇](https://github.com/easonhan007/webdriver_guide)，做了简单的wiki，[乙醇的blog](http://www.cnblogs.com/nbkhic)
+转载自[乙醇](https://github.com/easonhan007/webdriver_guide)，做了简单的wiki，[乙醇的blog](http://www.cnblogs.com/nbkhic)
 
 乙醇的webdriver实用指南，书籍查看[gitbook](https://www.gitbook.com/book/easonhan007/selenium-webdriver/details)。
 
