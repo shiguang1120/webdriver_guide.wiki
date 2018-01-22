@@ -1,5 +1,4 @@
-# Webdriver实用指南
-  * **[[Wiki Style Guide]]**
+#  [Webdriver实用指南]([Home])
   * **python篇**
     * [[安装开发环境]]
     * [[启动浏览器]]
