@@ -1,6 +1,6 @@
 ## python篇
 
-* [安装开发环境](/webdriver_guide/wiki/安装开发环境)
+* [安装开发环境](https://github.com/shiguang1120/webdriver_guide/wiki/安装开发环境)
 * [启动浏览器](/01/start_browser.py.md)
 * [关闭浏览器](/02/close_browser.py.md)
 * [浏览器最大化](/03/maximize_browser.py.md)
